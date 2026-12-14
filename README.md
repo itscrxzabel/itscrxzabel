@@ -1,4 +1,15 @@
-## Hi there 👋
+## Hi there, Welcome to my GitHub Profile 👋
+
+### About me
+
+I'm a Computer Science graduate (B.Sc., LMU Munich) who enjoys solving problems, including the ones that take a while to crack. I dig into documentation on my own, work in a structured way and care about clear, well-organised results. When I'm missing a skill, I deliberately build it, most recently through my own projects with Active Directory and Microsoft Sentinel. I'm looking to start in IT support, system administration or a SOC, in a collaborative team with flat hierarchies where I can keep growing.
+
+### Featured Projects
+
+### 🏆 Certifications
+
+[![Microsoft Certified: Azure Fundamentals](https://img.shields.io/badge/Microsoft-Azure_Fundamentals_(AZ--900)-0078D4?style=for-the-badge)](https://learn.microsoft.com/api/credentials/share/en-us/AbelTamrat-4773/7D618439EC6A9AC4?sharingId)
+[![Google IT Support Professional Certificate](https://img.shields.io/badge/Google-IT_Support_Professional_Certificate-4285F4?style=for-the-badge&logo=google&logoColor=white)](https://www.credly.com/badges/e77dbcf5-4e29-420b-93d5-2e20173f2e97)
 
 <!--
 **itscrxzabel/itscrxzabel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
